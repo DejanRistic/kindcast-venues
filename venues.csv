@@ -1,0 +1,311 @@
+id,name,alsoKnownAs,place,country,tz,elevationM,sports,leagues,tenants,roof,bearing,bearings,home,bearingSource,wikidata,osm,checked,lon,lat
+acrisure-bounce-house,Acrisure Bounce House,,"Orlando, FL",US,America/New_York,31,americanFootball,ncaaFbs,UCF Knights,open,0,,,osm,Q2925356,way/157938236,2026-12-25,-81.19263,28.60827
+acrisure-stadium,Acrisure Stadium,Heinz Field,"Pittsburgh, PA",US,America/New_York,239,americanFootball,nfl;ncaaFbs,Pittsburgh Steelers;Pittsburgh Panthers,open,155,,,osm,Q1067148,way/172659571,2026-12-25,-80.01577,40.44679
+aggie-memorial-stadium,Aggie Memorial Stadium,,"Las Cruces, NM",US,America/Denver,1189,americanFootball,ncaaFbs,New Mexico State Aggies,open,168,,,osm,Q4692211,way/268777480,2026-12-25,-106.74111,32.27964
+alamodome,Alamodome,,"San Antonio, TX",US,America/Chicago,202,americanFootball,ncaaFbs,UTSA Roadrunners,fixed,0,,,hand,Q1618347,,2026-12-25,-98.47889,29.41694
+albertsons-stadium,Albertsons Stadium,,"Boise, ID",US,America/Boise,834,americanFootball,ncaaFbs,Boise State Broncos,open,1,,,osm,Q2926064,way/747919074,2026-12-25,-116.19586,43.60286
+allegacy-federal-credit-union-stadium,Allegacy Federal Credit Union Stadium,,"Winston-Salem, NC",US,America/New_York,283,americanFootball,ncaaFbs,Wake Forest Demon Deacons,open,140,,,osm,Q1028275,way/639697958,2026-12-25,-80.25456,36.13057
+allegiant-stadium,Allegiant Stadium,,"Las Vegas, NV",US,America/Los_Angeles,629,americanFootball,nfl;ncaaFbs,Las Vegas Raiders;UNLV Rebels,fixed,18,,,hand,Q27768421,way/816371013,2026-12-25,-115.18333,36.09073
+allianz-arena,Allianz Arena,,"Munich, Bavaria",DE,Europe/Berlin,524,soccer,bundesliga,Bayern Munich,open,165,,,osm,Q127429,way/123121774,2026-12-25,11.6247,48.21879
+allianz-field,Allianz Field,,"Saint Paul, MN",US,America/Chicago,242,soccer,mls,Minnesota United,open,0,,,osm,Q22096631,way/588533251,2026-12-25,-93.16469,44.95311
+allianz-riviera,Allianz Riviera,,"Nice, Provence-Alpes-Côte d'Azur",FR,Europe/Paris,18,soccer,ligue1,Nice,open,170,,,osm,Q127372,way/202892015,2026-12-25,7.19262,43.7051
+allianz-stadium,Allianz Stadium,Juventus Stadium,"Turin, Piedmont",IT,Europe/Rome,245,soccer,serieA,Juventus,open,163,,,osm,Q62149,way/119509430,2026-12-25,7.64126,45.10958
+alumni-stadium,Alumni Stadium,,"Chestnut Hill, MA",US,America/New_York,35,americanFootball,ncaaFbs,Boston College Eagles,open,178,,,osm,Q598070,way/187088151,2026-12-25,-71.16646,42.33513
+america-first-field,America First Field,Rio Tinto Stadium,"Sandy, UT",US,America/Denver,1366,soccer,mls,Real Salt Lake,open,0,,,osm,Q1514798,way/1505435030,2026-12-25,-111.89336,40.58293
+american-express-stadium,American Express Stadium,Falmer Stadium,"Brighton, England",GB,Europe/London,29,soccer,premierLeague,Brighton & Hove Albion,open,120,,,osm,Q619409,way/150198701,2026-12-25,-0.08362,50.86157
+american-family-field,American Family Field,Miller Park,"Milwaukee, WI",US,America/Chicago,203,baseball,mlb,Milwaukee Brewers,retractable,129,,-87.97179 43.02853,hand,Q1339293,way/1209147114,2026-12-25,-87.97105,43.0281
+amfirst-stadium,AmFirst Stadium,JSU Stadium,"Jacksonville, AL",US,America/Chicago,218,americanFootball,ncaaFbs,Jacksonville State Gamecocks,open,95,,,osm,Q6108965,way/200695748,2026-12-25,-85.76629,33.82037
+amon-g-carter-stadium,Amon G. Carter Stadium,,"Fort Worth, TX",US,America/Chicago,203,americanFootball,ncaaFbs,TCU Horned Frogs,open,142,,,osm,Q473943,way/618978185,2026-12-25,-97.3681,32.70965
+anfield,Anfield,,"Liverpool, England",GB,Europe/London,30,soccer,premierLeague,Liverpool,open,40,,,osm,Q45671,way/124589354,2026-12-25,-2.96082,53.43085
+angel-stadium,Angel Stadium,,"Anaheim, CA",US,America/Los_Angeles,55,baseball,mlb,Los Angeles Angels,open,44,,-117.88326 33.79983,hand,Q531897,relation/11995643,2026-12-25,-117.8827,33.80032
+arrowhead-stadium,Arrowhead Stadium,,"Kansas City, MO",US,America/Chicago,290,americanFootball,nfl,Kansas City Chiefs,open,137,,,osm,Q544553,way/65960009,2026-12-25,-94.484,39.04893
+att-stadium,AT&T Stadium,,"Arlington, TX",US,America/Chicago,190,americanFootball,nfl,Dallas Cowboys,retractable,69,,,osm,Q838284,way/126705643,2026-12-25,-97.09284,32.74784
+audi-field,Audi Field,,"Washington, DC",US,America/New_York,6,soccer,mls,D.C. United,open,0,,,osm,Q5203387,way/1196917795,2026-12-25,-77.01286,38.8684
+autzen-stadium,Autzen Stadium,,"Eugene, OR",US,America/Los_Angeles,132,americanFootball,ncaaFbs,Oregon Ducks,open,105,,,osm,Q2873102,way/163758347,2026-12-25,-123.06851,44.05828
+balaidos,Balaídos,,"Vigo, Galicia",ES,Europe/Madrid,86,soccer,laLiga,Celta Vigo,open,67,,,osm,Q1326578,way/380374713,2026-12-25,-8.73968,42.21186
+bank-of-america-stadium,Bank of America Stadium,,"Charlotte, NC",US,America/New_York,272,americanFootball;soccer,nfl;mls,Carolina Panthers;Charlotte FC,open,140,,,osm,Q806673,way/187011790,2026-12-25,-80.85284,35.22583
+bayarena,BayArena,,"Leverkusen, North Rhine-Westphalia",DE,Europe/Berlin,52,soccer,bundesliga,Bayer Leverkusen,open,167,,,osm,Q156630,way/363276488,2026-12-25,7.0022,51.03823
+bc-place,BC Place,,"Vancouver, BC",CA,America/Vancouver,70,soccer,mls,Vancouver Whitecaps,retractable,54,,,osm,Q612227,way/1413962603,2026-12-25,-123.112,49.2767
+beaver-stadium,Beaver Stadium,,"State College, PA",US,America/New_York,351,americanFootball,ncaaFbs,Penn State Nittany Lions,open,135,,,osm,Q692816,way/37121822,2026-12-25,-77.85611,40.81219
+ben-hill-griffin-stadium,Ben Hill Griffin Stadium,,"Gainesville, FL",US,America/New_York,37,americanFootball,ncaaFbs,Florida Gators,open,0,,,osm,Q816516,way/119378491,2026-12-25,-82.34863,29.64993
+bill-snyder-family-football-stadium,Bill Snyder Family Football Stadium,,"Manhattan, KS",US,America/Chicago,315,americanFootball,ncaaFbs,Kansas State Wildcats,open,0,,,osm,Q2903355,way/1200999500,2026-12-25,-96.59386,39.20201
+bluenergy-stadium,Bluenergy Stadium,Stadio Friuli,"Udine, Friuli Venezia Giulia",IT,Europe/Rome,116,soccer,serieA,Udinese,open,163,,,osm,Q640031,way/124255724,2026-12-25,13.19989,46.08149
+bmo-field,BMO Field,,"Toronto, ON",CA,America/Toronto,92,soccer,mls,Toronto FC,open,159,,,osm,Q796351,way/22952579,2026-12-25,-79.41861,43.63329
+bmo-stadium,BMO Stadium,Banc of California Stadium,"Los Angeles, CA",US,America/Los_Angeles,96,soccer,mls,Los Angeles FC,open,0,,,osm,Q22096111,way/623565761,2026-12-25,-118.28405,34.01277
+bobby-dodd-stadium,Bobby Dodd Stadium,,"Atlanta, GA",US,America/New_York,336,americanFootball,ncaaFbs,Georgia Tech Yellow Jackets,open,0,,,osm,Q2907951,way/42793716,2026-12-25,-84.39286,33.7725
+boone-pickens-stadium,Boone Pickens Stadium,,"Stillwater, OK",US,America/Chicago,277,americanFootball,ncaaFbs,Oklahoma State Cowboys,open,89,,,osm,Q2910505,way/47026252,2026-12-25,-97.06648,36.12568
+bowers-stadium,Bowers Stadium,,"Huntsville, TX",US,America/Chicago,116,americanFootball,ncaaFbs,Sam Houston Bearkats,open,178,,,osm,Q4950911,way/199721849,2026-12-25,-95.54198,30.71393
+bridgeforth-stadium-and-zane-showker-field,Bridgeforth Stadium and Zane Showker Field,,"Harrisonburg, VA",US,America/New_York,406,americanFootball,ncaaFbs,James Madison Dukes,open,166,,,osm,Q4966496,way/118039010,2026-12-25,-78.87294,38.43524
+brooks-stadium,Brooks Stadium,,"Conway, SC",US,America/New_York,5,americanFootball,ncaaFbs,Coastal Carolina Chanticleers,open,0,,,osm,Q4975053,way/48704607,2026-12-25,-79.01749,33.79287
+bryant-denny-stadium,Bryant–Denny Stadium,,"Tuscaloosa, AL",US,America/Chicago,69,americanFootball,ncaaFbs,Alabama Crimson Tide,open,3,,,osm,Q995161,way/108946808,2026-12-25,-87.55046,33.20766
+busch-stadium,Busch Stadium,,"St. Louis, MO",US,America/Chicago,149,baseball,mlb,St. Louis Cardinals,open,62,,-90.19348 38.62236,hand,Q253546,relation/1818610,2026-12-25,-90.19277,38.62265
+caesars-superdome,Caesars Superdome,Louisiana Superdome,"New Orleans, LA",US,America/Chicago,18,americanFootball,nfl,New Orleans Saints,fixed,,,,,Q756452,,2026-12-25,-90.08111,29.95083
+california-memorial-stadium,California Memorial Stadium,,"Berkeley, CA",US,America/Los_Angeles,55,americanFootball,ncaaFbs,California Golden Bears,open,138,,,osm,Q1026837,way/109191425,2026-12-25,-122.25076,37.871
+camp-randall-stadium,Camp Randall Stadium,,"Madison, WI",US,America/Chicago,272,americanFootball,ncaaFbs,Wisconsin Badgers,open,0,,,osm,Q1029941,way/119881008,2026-12-25,-89.41269,43.06994
+campos-de-sport-de-el-sardinero,Campos de Sport de El Sardinero,,"Santander, Cantabria",ES,Europe/Madrid,1,soccer,laLiga,Racing Santander,open,158,,,osm,Q195391,way/181850130,2026-12-25,-3.79325,43.4763
+canvas-stadium,Canvas Stadium,,"Fort Collins, CO",US,America/Denver,1531,americanFootball,ncaaFbs,Colorado State Rams,open,0,,,osm,Q23995882,way/523482032,2026-12-25,-105.08845,40.56991
+carter-finley-stadium,Carter–Finley Stadium,,"Raleigh, NC",US,America/New_York,99,americanFootball,ncaaFbs,NC State Wolfpack,open,142,,,osm,Q945172,way/1350898669,2026-12-25,-78.71947,35.8008
+casino-del-sol-stadium,Casino Del Sol Stadium,Arizona Stadium,"Tucson, AZ",US,America/Phoenix,757,americanFootball,ncaaFbs,Arizona Wildcats,open,0,,,osm,Q947065,way/32976105,2026-12-25,-110.94883,32.22882
+cefcu-stadium,CEFCU Stadium,,"San Jose, CA",US,America/Los_Angeles,23,americanFootball,ncaaFbs,San Jose State Spartans,open,149,,,osm,Q2165358,way/285841346,2026-12-25,-121.86828,37.31972
+centennial-bank-stadium,Centennial Bank Stadium,,"Jonesboro, AR",US,America/Chicago,96,americanFootball,ncaaFbs,Arkansas State Red Wolves,open,1,,,osm,Q6541587,way/158898560,2026-12-25,-90.66718,35.84892
+center-parc-stadium,Center Parc Stadium,Turner Field,"Atlanta, GA",US,America/New_York,336,americanFootball,ncaaFbs,Georgia State Panthers,open,174,,,osm,Q28449162,way/255488112,2026-12-25,-84.3896,33.73555
+cepac-velodrome,CEPAC Vélodrome,Stade Vélodrome,"Marseille, Provence-Alpes-Côte d'Azur",FR,Europe/Paris,28,soccer,ligue1,Marseille,open,158,,,osm,Q202150,way/466491650,2026-12-25,5.39591,43.26984
+chase-field,Chase Field,,"Phoenix, AZ",US,America/Phoenix,366,baseball,mlb,Arizona Diamondbacks,retractable,0,,-112.06667 33.44476,hand,Q1068011,,2026-12-25,-112.06694,33.44528
+childrens-mercy-park,Children's Mercy Park,,"Kansas City, KS",US,America/Chicago,328,soccer,mls,Sporting Kansas City,open,53,,,osm,Q1787141,way/195234186,2026-12-25,-94.82319,39.12158
+citi-field,Citi Field,,"Queens, NY",US,America/New_York,13,baseball,mlb,New York Mets,open,13,,-73.84605 40.75647,hand,Q1072882,relation/8420709,2026-12-25,-73.84585,40.75711
+citizens-bank-park,Citizens Bank Park,,"Philadelphia, PA",US,America/New_York,8,baseball,mlb,Philadelphia Phillies,open,9,,-75.16662 39.90543,hand,Q912770,way/92483441,2026-12-25,-75.16649,39.90609
+city-ground,City Ground,,"Nottingham, England",GB,Europe/London,46,soccer,premierLeague,Nottingham Forest,open,113,,,osm,Q593446,way/16901197,2026-12-25,-1.13289,52.93994
+clarence-tc-ching-athletics-complex,Clarence T.C. Ching Athletics Complex,,"Honolulu, HI",US,Pacific/Honolulu,18,americanFootball,ncaaFbs,Hawaii Rainbow Warriors,open,138,,,osm,Q85752700,way/226760708,2026-12-25,-157.81712,21.29429
+comerica-park,Comerica Park,,"Detroit, MI",US,America/Detroit,192,baseball,mlb,Detroit Tigers,open,150,,-83.04908 42.33958,hand,Q868482,relation/2511840,2026-12-25,-83.0486,42.33896
+coors-field,Coors Field,,"Denver, CO",US,America/Denver,1636,baseball,mlb,Colorado Rockies,open,4,,-104.9942 39.75563,hand,Q1129916,way/25654510,2026-12-25,-104.99414,39.75628
+coventry-building-society-arena,Coventry Building Society Arena,Ricoh Arena,"Coventry, England",GB,Europe/London,89,soccer,premierLeague,Coventry City,open,26,,,osm,Q842077,way/31991381,2026-12-25,-1.49566,52.44812
+craven-cottage,Craven Cottage,,"London, England",GB,Europe/London,25,soccer,premierLeague,Fulham,open,156,,,osm,Q318043,way/124582889,2026-12-25,-0.22163,51.47489
+daikin-park,Daikin Park,Minute Maid Park,"Houston, TX",US,America/Chicago,30,baseball,mlb,Houston Astros,retractable,343,,-95.3553 29.75657,hand,Q1193671,way/44530814,2026-12-25,-95.35553,29.75722
+darrell-k-royal-texas-memorial-stadium,Darrell K Royal–Texas Memorial Stadium,,"Austin, TX",US,America/Chicago,165,americanFootball,ncaaFbs,Texas Longhorns,open,5,,,osm,Q1166591,way/187012995,2026-12-25,-97.73254,30.28366
+datcu-stadium,DATCU Stadium,Apogee Stadium,"Denton, TX",US,America/Chicago,206,americanFootball,ncaaFbs,North Texas Mean Green,open,0,,,osm,Q11597,way/561362481,2026-12-25,-97.15924,33.20394
+david-booth-kansas-memorial-stadium,David Booth Kansas Memorial Stadium,,"Lawrence, KS",US,America/Chicago,267,americanFootball,ncaaFbs,Kansas Jayhawks,open,0,,,osm,Q3305513,way/1414360314,2026-12-25,-95.24636,38.96301
+davis-wade-stadium,Davis Wade Stadium,,"Starkville, MS",US,America/Chicago,104,americanFootball,ncaaFbs,Mississippi State Bulldogs,open,13,,,osm,Q949608,way/191794074,2026-12-25,-88.79338,33.45634
+decathlon-arena,Decathlon Arena,Stade Pierre-Mauroy,"Villeneuve-d'Ascq, Hauts-de-France",FR,Europe/Paris,20,soccer,ligue1,Lille,retractable,166,,,osm,Q1410402,way/178547373,2026-12-25,3.13052,50.61191
+delaware-stadium,Delaware Stadium,,"Newark, DE",US,America/New_York,39,americanFootball,ncaaFbs,Delaware Fightin' Blue Hens,open,174,,,osm,Q14685363,way/48373255,2026-12-25,-75.74882,39.66173
+deutsche-bank-park,Deutsche Bank Park,Waldstadion,"Frankfurt, Hesse",DE,Europe/Berlin,113,soccer,bundesliga,Eintracht Frankfurt,retractable,127,,,osm,Q157273,way/24833322,2026-12-25,8.6454,50.06859
+dicks-sporting-goods-park,Dick's Sporting Goods Park,,"Commerce City, CO",US,America/Denver,1574,soccer,mls,Colorado Rapids,open,1,,,osm,Q1210268,way/547800355,2026-12-25,-104.89182,39.80568
+dignity-health-sports-park,Dignity Health Sports Park,,"Carson, CA",US,America/Los_Angeles,16,soccer,mls,LA Galaxy,open,0,,,osm,Q200684,way/315707096,2026-12-25,-118.26108,33.86432
+dix-stadium,Dix Stadium,,"Kent, OH",US,America/New_York,327,americanFootball,ncaaFbs,Kent State Golden Flashes,open,178,,,osm,Q5284768,way/232488801,2026-12-25,-81.31343,41.13908
+doak-campbell-stadium,Doak Campbell Stadium,,"Tallahassee, FL",US,America/New_York,71,americanFootball,ncaaFbs,Florida State Seminoles,open,135,,,osm,Q1233077,way/127128460,2026-12-25,-84.30441,30.43815
+dodger-stadium,Dodger Stadium,,"Los Angeles, CA",US,America/Los_Angeles,96,baseball,mlb,Los Angeles Dodgers,open,26,,-118.24028 34.0733,hand,Q247420,relation/6028410,2026-12-25,-118.23994,34.07389
+donald-w-reynolds-razorback-stadium,Donald W. Reynolds Razorback Stadium,,"Fayetteville, AR",US,America/Chicago,436,americanFootball,ncaaFbs,Arkansas Razorbacks,open,1,,,osm,Q1124181,way/187045675,2026-12-25,-94.17894,36.06809
+dowdy-ficklen-stadium,Dowdy–Ficklen Stadium,,"Greenville, NC",US,America/New_York,19,americanFootball,ncaaFbs,East Carolina Pirates,open,121,,,osm,Q3038295,way/170965120,2026-12-25,-77.36526,35.59647
+doyt-perry-stadium,Doyt Perry Stadium,,"Bowling Green, OH",US,America/New_York,213,americanFootball,ncaaFbs,Bowling Green Falcons,open,1,,,osm,Q5303813,way/38422057,2026-12-25,-83.62249,41.37805
+el-sadar,El Sadar,,"Pamplona, Navarre",ES,Europe/Madrid,455,soccer,laLiga,Osasuna,open,118,,,osm,Q735783,way/264079724,2026-12-25,-1.63713,42.79667
+elland-road,Elland Road,,"Leeds, England",GB,Europe/London,50,soccer,premierLeague,Leeds United,open,151,,,osm,Q619505,way/78502311,2026-12-25,-1.57217,53.77779
+emirates-stadium,Emirates Stadium,,"London, England",GB,Europe/London,25,soccer,premierLeague,Arsenal,open,1,,,osm,Q163995,way/50868890,2026-12-25,-0.10839,51.55504
+empower-field-at-mile-high,Empower Field at Mile High,,"Denver, CO",US,America/Denver,1636,americanFootball,nfl,Denver Broncos,open,0,,,osm,Q1046135,way/72605220,2026-12-25,-105.02011,39.74394
+energizer-park,Energizer Park,CityPark,"St. Louis, MO",US,America/Chicago,149,soccer,mls,St. Louis City SC,open,15,,,osm,Q30591730,way/1268400177,2026-12-25,-90.21032,38.63132
+estadi-ciutat-de-valencia,Estadi Ciutat de València,,Valencia,ES,Europe/Madrid,10,soccer,laLiga,Levante,open,15,,,osm,Q1122715,way/549557291,2026-12-25,-0.36383,39.49468
+estadio-coliseum,Estadio Coliseum,,"Getafe, Community of Madrid",ES,Europe/Madrid,636,soccer,laLiga,Getafe,open,172,,,osm,Q929109,way/118386524,2026-12-25,-3.71496,40.32573
+estadio-de-la-cartuja,Estadio de La Cartuja,,"Seville, Andalusia",ES,Europe/Madrid,16,soccer,laLiga,Real Betis,open,1,,,osm,Q368737,way/22741912,2026-12-25,-6.00463,37.41721
+estadio-de-la-ceramica,Estadio de la Cerámica,El Madrigal,"Villarreal, Valencian Community",ES,Europe/Madrid,48,soccer,laLiga,Villarreal,open,48,,,osm,Q741157,way/464618828,2026-12-25,-0.10346,39.94412
+estadio-de-vallecas,Estadio de Vallecas,,Madrid,ES,Europe/Madrid,665,soccer,laLiga,Rayo Vallecano,open,124,,,osm,Q983806,way/28049445,2026-12-25,-3.65858,40.39183
+estadio-manuel-martinez-valero,Estadio Manuel Martínez Valero,,"Elche, Valencian Community",ES,Europe/Madrid,81,soccer,laLiga,Elche,open,175,,,osm,Q953600,way/79833561,2026-12-25,-0.66333,38.26706
+etihad-stadium,Etihad Stadium,City of Manchester Stadium,"Manchester, England",GB,Europe/London,51,soccer,premierLeague,Manchester City,open,170,,,osm,Q48159,way/136117083,2026-12-25,-2.2004,53.48317
+europa-park-stadion,Europa-Park-Stadion,,"Freiburg, Baden-Württemberg",DE,Europe/Berlin,279,soccer,bundesliga,Freiburg,open,160,,,osm,Q64586775,way/1177370956,2026-12-25,7.82968,48.02162
+everbank-stadium,EverBank Stadium,,"Jacksonville, FL",US,America/New_York,12,americanFootball,nfl,Jacksonville Jaguars,open,16,,,osm,Q635117,way/172665883,2026-12-25,-81.63734,30.32391
+falcon-stadium,Falcon Stadium,,"Colorado Springs, CO",US,America/Denver,2018,americanFootball,ncaaFbs,Air Force Falcons,open,1,,,osm,Q907843,way/610745998,2026-12-25,-104.84352,38.99708
+fargodome,Fargodome,,"Fargo, ND",US,America/Chicago,279,americanFootball,ncaaFbs,North Dakota State Bison,fixed,0,,,hand,Q5435127,,2026-12-25,-96.80155,46.90304
+faurot-field,Faurot Field,,"Columbia, MO",US,America/Chicago,219,americanFootball,ncaaFbs,Missouri Tigers,open,22,,,osm,Q1320105,way/109316062,2026-12-25,-92.33321,38.93584
+fenway-park,Fenway Park,,"Boston, MA",US,America/New_York,38,baseball,mlb,Boston Red Sox,open,45,,-71.09783 42.34615,hand,Q49136,way/813683133,2026-12-25,-71.09724,42.34659
+fifth-third-stadium,Fifth Third Stadium,,"Kennesaw, GA",US,America/New_York,331,americanFootball,ncaaFbs,Kennesaw State Owls,open,0,,,osm,Q6389756,way/246685663,2026-12-25,-84.56761,34.02894
+first-community-stadium,First Community Stadium,,"Houston, TX",US,America/Chicago,30,americanFootball,ncaaFbs,Rice Owls,open,0,,,osm,Q1857419,way/187096451,2026-12-25,-95.40932,29.71632
+firstbank-stadium,FirstBank Stadium,Vanderbilt Stadium,"Nashville, TN",US,America/Chicago,171,americanFootball,ncaaFbs,Vanderbilt Commodores,open,9,,,osm,Q3554494,way/185562957,2026-12-25,-86.80891,36.14402
+flagler-credit-union-stadium,Flagler Credit Union Stadium,FAU Stadium,"Boca Raton, FL",US,America/New_York,11,americanFootball,ncaaFbs,Florida Atlantic Owls,open,165,,,osm,Q5513195,way/261772138,2026-12-25,-80.10162,26.37615
+folsom-field,Folsom Field,,"Boulder, CO",US,America/Denver,1630,americanFootball,ncaaFbs,Colorado Buffaloes,open,0,,,osm,Q3075131,way/1350683374,2026-12-25,-105.26692,40.00946
+ford-field,Ford Field,,"Detroit, MI",US,America/Detroit,192,americanFootball,nfl,Detroit Lions,fixed,,,,,Q1142586,,2026-12-25,-83.04556,42.34
+galaxy-stadium,Galaxy Stadium,,"Lubbock, TX",US,America/Chicago,979,americanFootball,ncaaFbs,Texas Tech Red Raiders,open,0,,,osm,Q3183551,way/242315852,2026-12-25,-101.87292,33.5911
+gaylord-family-oklahoma-memorial-stadium,Gaylord Family Oklahoma Memorial Stadium,,"Norman, OK",US,America/Chicago,361,americanFootball,ncaaFbs,Oklahoma Sooners,open,0,,,osm,Q1496586,way/1351187293,2026-12-25,-97.44233,35.20585
+geodis-park,Geodis Park,,"Nashville, TN",US,America/Chicago,171,soccer,mls,Nashville SC,open,164,,,osm,Q47528203,way/1056868016,2026-12-25,-86.76599,36.13009
+gerald-j-ford-stadium,Gerald J. Ford Stadium,,"Dallas, TX",US,America/Chicago,139,americanFootball,ncaaFbs,SMU Mustangs,open,1,,,osm,Q390127,way/1312507363,2026-12-25,-96.78277,32.83776
+gies-memorial-stadium,Gies Memorial Stadium,,"Champaign, IL",US,America/Chicago,228,americanFootball,ncaaFbs,Illinois Fighting Illini,open,179,,,osm,Q3305514,way/144183174,2026-12-25,-88.23596,40.09931
+gillette-stadium,Gillette Stadium,,"Foxborough, MA",US,America/New_York,66,americanFootball;soccer,nfl;mls,New England Patriots;New England Revolution,open,162,,,osm,Q373355,way/129176835,2026-12-25,-71.26435,42.09093
+glass-bowl,Glass Bowl,,"Toledo, OH",US,America/New_York,189,americanFootball,ncaaFbs,Toledo Rockets,open,2,,,osm,Q5567033,way/234141571,2026-12-25,-83.61357,41.65728
+globe-life-field,Globe Life Field,,"Arlington, TX",US,America/Chicago,190,baseball,mlb,Texas Rangers,retractable,30,,-97.08476 32.747,hand,Q24284037,,2026-12-25,-97.08417,32.74736
+great-american-ball-park,Great American Ball Park,,"Cincinnati, OH",US,America/New_York,267,baseball,mlb,Cincinnati Reds,open,122,,-84.50711 39.09752,hand,Q979975,way/31009218,2026-12-25,-84.50647,39.09718
+groupama-stadium,Groupama Stadium,Parc Olympique Lyonnais,"Décines-Charpieu, Auvergne-Rhône-Alpes",FR,Europe/Paris,203,soccer,ligue1,Lyon,open,178,,,osm,Q8507,way/914330757,2026-12-25,4.98202,45.76521
+gtech-community-stadium,Gtech Community Stadium,Brentford Community Stadium,"London, England",GB,Europe/London,25,soccer,premierLeague,Brentford,open,59,,,osm,Q4961609,way/703148307,2026-12-25,-0.2888,51.49077
+h-a-chapman-stadium,H. A. Chapman Stadium,,"Tulsa, OK",US,America/Chicago,226,americanFootball,ncaaFbs,Tulsa Golden Hurricane,open,0,,,osm,Q3486226,way/189168462,2026-12-25,-95.94378,36.14888
+hancock-whitney-stadium,Hancock Whitney Stadium,,"Mobile, AL",US,America/Chicago,12,americanFootball,ncaaFbs,South Alabama Jaguars,open,0,,,osm,Q83590158,way/1241586375,2026-12-25,-88.19201,30.69693
+hard-rock-stadium,Hard Rock Stadium,,"Miami Gardens, FL",US,America/New_York,9,americanFootball,nfl;ncaaFbs,Miami Dolphins;Miami Hurricanes,open,121,,,osm,Q864339,way/171419978,2026-12-25,-80.23885,25.95793
+highmark-stadium,Highmark Stadium,,"Orchard Park, NY",US,America/New_York,184,americanFootball,nfl,Buffalo Bills,open,168,,,osm,Q16251517,way/1577454592,2026-12-25,-78.79218,42.77298
+hill-dickinson-stadium,Hill Dickinson Stadium,Everton Stadium,"Liverpool, England",GB,Europe/London,30,soccer,premierLeague,Everton,open,177,,,osm,Q29347805,way/1367633432,2026-12-25,-3.00271,53.42496
+home-deluxe-arena,Home Deluxe Arena,,"Paderborn, North Rhine-Westphalia",DE,Europe/Berlin,118,soccer,bundesliga,Paderborn,open,178,,,osm,Q567402,way/281509634,2026-12-25,8.71106,51.73078
+hornet-stadium,Hornet Stadium,,"Sacramento, CA",US,America/Los_Angeles,14,americanFootball,ncaaFbs,Sacramento State Hornets,open,167,,,osm,Q9004779,way/535418848,2026-12-25,-121.42295,38.55567
+houchens-industries-l-t-smith-stadium,Houchens Industries–L. T. Smith Stadium,,"Bowling Green, KY",US,America/Chicago,163,americanFootball,ncaaFbs,Western Kentucky Hilltoppers,open,133,,,osm,Q5912732,way/313576575,2026-12-25,-86.45939,36.98469
+huntington-bank-field,Huntington Bank Field,Cleveland Browns Stadium,"Cleveland, OH",US,America/New_York,204,americanFootball,nfl,Cleveland Browns,open,56,,,osm,Q1100756,way/172658198,2026-12-25,-81.69958,41.50603
+huntington-bank-stadium,Huntington Bank Stadium,,"Minneapolis, MN",US,America/Chicago,262,americanFootball,ncaaFbs,Minnesota Golden Gophers,open,90,,,osm,Q3512039,way/42639671,2026-12-25,-93.22458,44.97654
+huskie-stadium,Huskie Stadium,,"DeKalb, IL",US,America/Chicago,270,americanFootball,ncaaFbs,Northern Illinois Huskies,open,0,,,osm,Q5949339,way/194235613,2026-12-25,-88.77781,41.93394
+husky-stadium,Husky Stadium,,"Seattle, WA",US,America/Los_Angeles,56,americanFootball,ncaaFbs,Washington Huskies,open,108,,,osm,Q1136463,way/235758229,2026-12-25,-122.30161,47.65031
+infocision-stadium-summa-field,InfoCision Stadium – Summa Field,,"Akron, OH",US,America/New_York,295,americanFootball,ncaaFbs,Akron Zips,open,1,,,osm,Q6030359,way/160904096,2026-12-25,-81.50842,41.07258
+interco-stadium,Inter&Co Stadium,,"Orlando, FL",US,America/New_York,54,soccer,mls,Orlando City,open,179,,,osm,Q16846942,way/660247839,2026-12-25,-81.38903,28.54108
+ista-borussia-park,ista Borussia-Park,Borussia-Park,"Mönchengladbach, North Rhine-Westphalia",DE,Europe/Berlin,57,soccer,bundesliga,Borussia Mönchengladbach,open,29,,,osm,Q154074,way/30683533,2026-12-25,6.3854,51.17463
+jack-trice-stadium,Jack Trice Stadium,,"Ames, IA",US,America/Chicago,292,americanFootball,ncaaFbs,Iowa State Cyclones,open,179,,,osm,Q3157332,way/101135481,2026-12-25,-93.63578,42.014
+jerry-richardson-stadium,Jerry Richardson Stadium,,"Charlotte, NC",US,America/New_York,272,americanFootball,ncaaFbs,Charlotte 49ers,open,131,,,osm,Q14707992,way/1054116866,2026-12-25,-80.74012,35.31051
+jma-wireless-dome,JMA Wireless Dome,Carrier Dome,"Syracuse, NY",US,America/New_York,129,americanFootball,ncaaFbs,Syracuse Orange,fixed,90,,,hand,Q2739617,,2026-12-25,-76.13639,43.03611
+joan-c-edwards-stadium,Joan C. Edwards Stadium,,"Huntington, WV",US,America/New_York,176,americanFootball,ncaaFbs,Marshall Thundering Herd,open,168,,,osm,Q3179563,way/182054956,2026-12-25,-82.42095,38.42496
+joe-aillet-stadium,Joe Aillet Stadium,,"Ruston, LA",US,America/Chicago,104,americanFootball,ncaaFbs,Louisiana Tech Bulldogs,open,149,,,osm,Q6208302,way/116711402,2026-12-25,-92.65592,32.53213
+johnny-red-floyd-stadium,"Johnny ""Red"" Floyd Stadium",,"Murfreesboro, TN",US,America/Chicago,191,americanFootball,ncaaFbs,Middle Tennessee Blue Raiders,open,4,,,osm,Q14709982,way/114615544,2026-12-25,-86.36816,35.85118
+jordan-hare-stadium,Jordan–Hare Stadium,,"Auburn, AL",US,America/Chicago,220,americanFootball,ncaaFbs,Auburn Tigers,open,32,,,osm,Q945548,way/182002472,2026-12-25,-85.48913,32.60223
+kauffman-stadium,Kauffman Stadium,,"Kansas City, MO",US,America/Chicago,290,baseball,mlb,Kansas City Royals,open,46,,-94.48087 39.05118,hand,Q1737017,way/128221738,2026-12-25,-94.48027,39.05163
+kelly-shorts-stadium,Kelly/Shorts Stadium,,"Mount Pleasant, MI",US,America/Detroit,236,americanFootball,ncaaFbs,Central Michigan Chippewas,open,0,,,osm,Q6385914,way/182550058,2026-12-25,-84.77084,43.57763
+kenan-stadium,Kenan Stadium,,"Chapel Hill, NC",US,America/New_York,149,americanFootball,ncaaFbs,North Carolina Tar Heels,open,115,,,osm,Q1627986,way/44056130,2026-12-25,-79.04786,35.90695
+kidd-brewer-stadium,Kidd Brewer Stadium,,"Boone, NC",US,America/New_York,984,americanFootball,ncaaFbs,Appalachian State Mountaineers,open,168,,,osm,Q6404623,way/207628331,2026-12-25,-81.68549,36.2116
+kinnick-stadium,Kinnick Stadium,,"Iowa City, IA",US,America/Chicago,204,americanFootball,ncaaFbs,Iowa Hawkeyes,open,0,,,osm,Q3197181,way/162779822,2026-12-25,-91.55109,41.65865
+kroger-field,Kroger Field,Commonwealth Stadium,"Lexington, KY",US,America/New_York,298,americanFootball,ncaaFbs,Kentucky Wildcats,open,121,,,osm,Q517268,way/1351198365,2026-12-25,-84.50515,38.02278
+kyle-field,Kyle Field,,"College Station, TX",US,America/Chicago,107,americanFootball,ncaaFbs,Texas A&M Aggies,open,141,,,osm,Q945223,way/45830130,2026-12-25,-96.34038,30.60988
+la-rosaleda,La Rosaleda,,"Málaga, Andalusia",ES,Europe/Madrid,22,soccer,laLiga,Málaga,open,4,,,osm,Q695879,way/146539044,2026-12-25,-4.42658,36.73422
+lambeau-field,Lambeau Field,,"Green Bay, WI",US,America/Chicago,182,americanFootball,nfl,Green Bay Packers,open,0,,,osm,Q860790,way/145797338,2026-12-25,-88.06222,44.50133
+lane-stadium,Lane Stadium,,"Blacksburg, VA",US,America/New_York,631,americanFootball,ncaaFbs,Virginia Tech Hokies,open,178,,,osm,Q3217144,way/33743512,2026-12-25,-80.41805,37.22001
+lavell-edwards-stadium,LaVell Edwards Stadium,,"Provo, UT",US,America/Denver,1394,americanFootball,ncaaFbs,BYU Cougars,open,179,,,osm,Q907890,way/986379377,2026-12-25,-111.65452,40.25754
+levis-stadium,Levi's Stadium,,"Santa Clara, CA",US,America/Los_Angeles,23,americanFootball,nfl,San Francisco 49ers,open,152,,,osm,Q7419343,way/357300430,2026-12-25,-121.9698,37.40318
+lincoln-financial-field,Lincoln Financial Field,,"Philadelphia, PA",US,America/New_York,8,americanFootball,nfl;ncaaFbs,Philadelphia Eagles;Temple Owls,open,171,,,osm,Q1052370,way/708050530,2026-12-25,-75.16746,39.9008
+ln-federal-credit-union-stadium,L&N Federal Credit Union Stadium,Cardinal Stadium,"Louisville, KY",US,America/Kentucky/Louisville,143,americanFootball,ncaaFbs,Louisville Cardinals,open,9,,,osm,Q3362725,way/144054473,2026-12-25,-85.75879,38.20589
+loandepot-park,LoanDepot Park,Marlins Park,"Miami, FL",US,America/New_York,25,baseball,mlb,Miami Marlins,retractable,128,,-80.22031 25.77847,hand,Q1368138,,2026-12-25,-80.21972,25.77806
+los-angeles-memorial-coliseum,Los Angeles Memorial Coliseum,,"Los Angeles, CA",US,America/Los_Angeles,96,americanFootball,ncaaFbs,USC Trojans,open,90,,,osm,Q849784,way/119353446,2026-12-25,-118.28805,34.01405
+lucas-oil-stadium,Lucas Oil Stadium,,"Indianapolis, IN",US,America/Indiana/Indianapolis,248,americanFootball,nfl,Indianapolis Colts,retractable,2,,,hand,Q867160,,2026-12-25,-86.16381,39.76006
+lumen-field,Lumen Field,,"Seattle, WA",US,America/Los_Angeles,56,americanFootball;soccer,nfl;mls,Seattle Seahawks;Seattle Sounders,open,0,,,osm,Q612736,way/163840038,2026-12-25,-122.33163,47.59516
+m-m-roberts-stadium,M. M. Roberts Stadium,,"Hattiesburg, MS",US,America/Chicago,54,americanFootball,ncaaFbs,Southern Miss Golden Eagles,open,0,,,osm,Q3272445,way/187077449,2026-12-25,-89.33124,31.32902
+mackay-stadium,Mackay Stadium,,"Reno, NV",US,America/Los_Angeles,1380,americanFootball,ncaaFbs,Nevada Wolf Pack,open,141,,,osm,Q6588235,way/354409943,2026-12-25,-119.81756,39.54695
+malone-stadium,Malone Stadium,,"Monroe, LA",US,America/Chicago,28,americanFootball,ncaaFbs,Louisiana–Monroe Warhawks,open,14,,,osm,Q6744512,way/182053138,2026-12-25,-92.06597,32.53092
+mapei-stadium,Mapei Stadium,Stadio Città del Tricolore,"Reggio Emilia, Emilia-Romagna",IT,Europe/Rome,69,soccer,serieA,Sassuolo,open,167,,,osm,Q1887221,way/177767516,2026-12-25,10.64968,44.71454
+martin-stadium,Martin Stadium,,"Pullman, WA",US,America/Los_Angeles,713,americanFootball,ncaaFbs,Washington State Cougars,open,90,,,osm,Q2409690,way/39515216,2026-12-25,-117.16044,46.73183
+maverik-stadium,Maverik Stadium,,"Logan, UT",US,America/Denver,1381,americanFootball,ncaaFbs,Utah State Aggies,open,0,,,osm,Q7363266,way/226181231,2026-12-25,-111.81161,41.75176
+mclane-stadium,McLane Stadium,,"Waco, TX",US,America/Chicago,147,americanFootball,ncaaFbs,Baylor Bears,open,174,,,osm,Q4874608,way/386520289,2026-12-25,-97.11564,31.55821
+memorial-stadium,Memorial Stadium,,"Bloomington, IN",US,America/Indiana/Indianapolis,243,americanFootball,ncaaFbs,Indiana Hoosiers,open,0,,,osm,Q3305509,way/105108429,2026-12-25,-86.52563,39.18089
+memorial-stadium-clemson,Memorial Stadium,,"Clemson, SC",US,America/New_York,222,americanFootball,ncaaFbs,Clemson Tigers,open,76,,,osm,Q543579,way/26996809,2026-12-25,-82.84319,34.67874
+memorial-stadium-lincoln,Memorial Stadium,,"Lincoln, NE",US,America/Chicago,366,americanFootball,ncaaFbs,Nebraska Cornhuskers,open,0,,,osm,Q383557,way/44098265,2026-12-25,-96.70564,40.82063
+mendizorrotza,Mendizorrotza,,"Vitoria-Gasteiz, Basque Country",ES,Europe/Madrid,547,soccer,laLiga,Alavés,open,98,,,osm,Q1369390,way/654203648,2026-12-25,-2.68825,42.83708
+mercedes-benz-stadium,Mercedes-Benz Stadium,,"Atlanta, GA",US,America/New_York,336,americanFootball;soccer,nfl;mls,Atlanta Falcons;Atlanta United,retractable,69,,,hand,Q7007552,,2026-12-25,-84.40083,33.75528
+mestalla,Mestalla,,Valencia,ES,Europe/Madrid,10,soccer,laLiga,Valencia,open,11,,,osm,Q202762,way/24044927,2026-12-25,-0.35824,39.47461
+metlife-stadium,MetLife Stadium,,"East Rutherford, NJ",US,America/New_York,57,americanFootball,nfl,New York Giants;New York Jets,open,166,,,osm,Q10862290,way/180559973,2026-12-25,-74.07436,40.81353
+mewa-arena,Mewa Arena,,"Mainz, Rhineland-Palatinate",DE,Europe/Berlin,125,soccer,bundesliga,Mainz 05,open,64,,,osm,Q392494,way/91231799,2026-12-25,8.22447,49.98395
+mhparena,MHPArena,Neckarstadion,"Stuttgart, Baden-Württemberg",DE,Europe/Berlin,252,soccer,bundesliga,VfB Stuttgart,open,129,,,osm,Q152349,way/34685362,2026-12-25,9.23208,48.79225
+michie-stadium,Michie Stadium,,"West Point, NY",US,America/New_York,54,americanFootball,ncaaFbs,Army Black Knights,open,1,,,osm,Q3311487,way/135580097,2026-12-25,-73.96414,41.38756
+michigan-stadium,Michigan Stadium,,"Ann Arbor, MI",US,America/Detroit,271,americanFootball,ncaaFbs,Michigan Wolverines,open,179,,,osm,Q1640118,way/181983810,2026-12-25,-83.74873,42.26588
+milan-puskar-stadium,Milan Puskar Stadium,,"Morgantown, WV",US,America/New_York,275,americanFootball,ncaaFbs,West Virginia Mountaineers,open,152,,,osm,Q1179474,way/242314749,2026-12-25,-79.95506,39.6502
+mkm-stadium,MKM Stadium,KC Stadium,"Hull, England",GB,Europe/London,8,soccer,premierLeague,Hull City,open,139,,,osm,Q630160,way/219432086,2026-12-25,-0.36775,53.74626
+mountain-america-stadium,Mountain America Stadium,Sun Devil Stadium,"Tempe, AZ",US,America/Phoenix,352,americanFootball,ncaaFbs,Arizona State Sun Devils,open,14,,,osm,Q1849318,way/30420677,2026-12-25,-111.93257,33.42643
+mt-bank-stadium,M&T Bank Stadium,,"Baltimore, MD",US,America/New_York,35,americanFootball,nfl,Baltimore Ravens,open,110,,,osm,Q1141336,way/172620322,2026-12-25,-76.6227,39.27797
+nationals-park,Nationals Park,,"Washington, DC",US,America/New_York,7,baseball,mlb,Washington Nationals,open,28,,-77.00779 38.87245,hand,Q517545,way/67260403,2026-12-25,-77.0074,38.87303
+navy-marine-corps-memorial-stadium,Navy–Marine Corps Memorial Stadium,,"Annapolis, MD",US,America/New_York,16,americanFootball,ncaaFbs,Navy Midshipmen,open,141,,,osm,Q3337331,way/38305510,2026-12-25,-76.50708,38.98477
+new-balance-arena,New Balance Arena,Gewiss Stadium,"Bergamo, Lombardy",IT,Europe/Rome,260,soccer,serieA,Atalanta,open,31,,,osm,Q780526,way/43270093,2026-12-25,9.68083,45.70921
+neyland-stadium,Neyland Stadium,,"Knoxville, TN",US,America/New_York,277,americanFootball,ncaaFbs,Tennessee Volunteers,open,143,,,osm,Q1984022,way/1563601625,2026-12-25,-83.92499,35.95499
+nippert-stadium,Nippert Stadium,,"Cincinnati, OH",US,America/New_York,267,americanFootball,ncaaFbs,Cincinnati Bearcats,open,31,,,osm,Q3342107,way/35263578,2026-12-25,-84.51621,39.13124
+nissan-stadium,Nissan Stadium,,"Nashville, TN",US,America/Chicago,171,americanFootball,nfl,Tennessee Titans,open,155,,,osm,Q1142992,way/172668023,2026-12-25,-86.77128,36.16647
+northwest-stadium,Northwest Stadium,FedExField,"Landover, MD",US,America/New_York,64,americanFootball,nfl,Washington Commanders,open,119,,,osm,Q583085,way/612644655,2026-12-25,-76.8645,38.90767
+notre-dame-stadium,Notre Dame Stadium,,"South Bend, IN",US,America/Indiana/Indianapolis,223,americanFootball,ncaaFbs,Notre Dame Fighting Irish,open,179,,,osm,Q847043,way/126796511,2026-12-25,-86.23392,41.6984
+nu-stadium,Nu Stadium,,"Miami, FL",US,America/New_York,25,soccer,mls,Inter Miami,open,17,,,osm,Q17018920,way/1496805457,2026-12-25,-80.25936,25.79249
+ohio-stadium,Ohio Stadium,,"Columbus, OH",US,America/New_York,242,americanFootball,ncaaFbs,Ohio State Buckeyes,open,7,,,osm,Q774694,way/24816039,2026-12-25,-83.01974,40.00166
+old-trafford,Old Trafford,,"Manchester, England",GB,Europe/London,51,soccer,premierLeague,Manchester United,open,71,,,osm,Q83457,way/165256230,2026-12-25,-2.29135,53.46307
+oracle-park,Oracle Park,,"San Francisco, CA",US,America/Los_Angeles,28,baseball,mlb,San Francisco Giants,open,85,,-122.39001 37.77836,hand,Q298585,way/500283910,2026-12-25,-122.38922,37.77841
+oriole-park-at-camden-yards,Oriole Park at Camden Yards,Camden Yards,"Baltimore, MD",US,America/New_York,35,baseball,mlb,Baltimore Orioles,open,31,,-76.62201 39.28339,hand,Q1141174,relation/2205482,2026-12-25,-76.62156,39.28398
+our-lady-of-lourdes-stadium,Our Lady of Lourdes Stadium,Cajun Field,"Lafayette, LA",US,America/Chicago,15,americanFootball,ncaaFbs,Louisiana Ragin' Cajuns,open,141,,,osm,Q5018009,way/101072727,2026-12-25,-92.04172,30.21587
+parc-des-princes,Parc des Princes,,"Paris, Île-de-France",FR,Europe/Paris,42,soccer,ligue1,Paris Saint-Germain,open,35,,,osm,Q193431,way/88005247,2026-12-25,2.25307,48.84143
+paulson-stadium,Paulson Stadium,,"Statesboro, GA",US,America/New_York,82,americanFootball,ncaaFbs,Georgia Southern Eagles,open,92,,,osm,Q7155374,way/182052544,2026-12-25,-81.78314,32.41219
+paycor-stadium,Paycor Stadium,Paul Brown Stadium,"Cincinnati, OH",US,America/New_York,267,americanFootball,nfl,Cincinnati Bengals,open,141,,,osm,Q1632294,way/32946979,2026-12-25,-84.51605,39.09545
+paypal-park,PayPal Park,,"San Jose, CA",US,America/Los_Angeles,23,soccer,mls,San Jose Earthquakes,open,32,,,osm,Q3046470,way/347759652,2026-12-25,-121.9246,37.35116
+peden-stadium,Peden Stadium,,"Athens, OH",US,America/New_York,224,americanFootball,ncaaFbs,Ohio Bobcats,open,9,,,osm,Q7159081,way/38525351,2026-12-25,-82.10293,39.32099
+petco-park,Petco Park,,"San Diego, CA",US,America/Los_Angeles,20,baseball,mlb,San Diego Padres,open,0,,-117.15706 32.70697,hand,Q1194586,way/429353143,2026-12-25,-117.15706,32.70759
+pitbull-stadium,Pitbull Stadium,,"Miami, FL",US,America/New_York,8,americanFootball,ncaaFbs,FIU Panthers,open,89,,,osm,Q1388701,way/418861089,2026-12-25,-80.3779,25.75251
+plaster-stadium,Plaster Stadium,,"Springfield, MO",US,America/Chicago,399,americanFootball,ncaaFbs,Missouri State Bears,open,1,,,osm,Q7202020,way/134103670,2026-12-25,-93.27985,37.19763
+pnc-park,PNC Park,,"Pittsburgh, PA",US,America/New_York,239,baseball,mlb,Pittsburgh Pirates,open,116,,-80.00628 40.44712,hand,Q1151177,way/222405385,2026-12-25,-80.00552,40.44683
+portman-road,Portman Road,,"Ipswich, England",GB,Europe/London,18,soccer,premierLeague,Ipswich Town,open,172,,,osm,Q619558,way/27771023,2026-12-25,1.14529,52.05495
+pratt-whitney-stadium,Pratt & Whitney Stadium,Rentschler Field,"East Hartford, CT",US,America/New_York,19,americanFootball,ncaaFbs,UConn Huskies,open,120,,,osm,Q3113144,way/187066996,2026-12-25,-72.61884,41.75961
+progressive-field,Progressive Field,Jacobs Field,"Cleveland, OH",US,America/New_York,204,baseball,mlb,Cleveland Guardians,open,0,,-81.68529 41.49537,hand,Q1154053,way/245219318,2026-12-25,-81.68529,41.49607
+protective-stadium,Protective Stadium,,"Birmingham, AL",US,America/Chicago,187,americanFootball,ncaaFbs,UAB Blazers,open,161,,,osm,Q83506289,way/904290712,2026-12-25,-86.80919,33.52785
+providence-park,Providence Park,,"Portland, OR",US,America/Los_Angeles,15,soccer,mls,Portland Timbers,open,21,,,osm,Q262291,way/99615149,2026-12-25,-122.6918,45.52153
+q2-stadium,Q2 Stadium,,"Austin, TX",US,America/Chicago,165,soccer,mls,Austin FC,open,159,,,osm,Q56278477,way/953824941,2026-12-25,-97.71942,30.38772
+ramon-sanchez-pizjuan,Ramón Sánchez-Pizjuán,,"Seville, Andalusia",ES,Europe/Madrid,16,soccer,laLiga,Sevilla,open,6,,,osm,Q275429,way/22742144,2026-12-25,-5.97057,37.38405
+rate-field,Rate Field,Guaranteed Rate Field,"Chicago, IL",US,America/Chicago,180,baseball,mlb,Chicago White Sox,open,127,,-87.6344 41.83028,hand,Q633613,relation/3834547,2026-12-25,-87.63366,41.82986
+raymond-james-stadium,Raymond James Stadium,,"Tampa, FL",US,America/New_York,41,americanFootball,nfl;ncaaFbs,Tampa Bay Buccaneers;South Florida Bulls,open,0,,,osm,Q1141343,way/172698720,2026-12-25,-82.50335,27.97597
+rcde-stadium,RCDE Stadium,Cornellà-El Prat,"Cornellà de Llobregat, Catalonia",ES,Europe/Madrid,18,soccer,laLiga,Espanyol,open,10,,,osm,Q473223,way/111793518,2026-12-25,2.07563,41.34786
+reale-arena,Reale Arena,Anoeta,"San Sebastián, Basque Country",ES,Europe/Madrid,17,soccer,laLiga,Real Sociedad,open,144,,,osm,Q917845,way/38622725,2026-12-25,-1.97355,43.30139
+red-bull-arena,Red Bull Arena,,"Leipzig, Saxony",DE,Europe/Berlin,116,soccer,bundesliga,RB Leipzig,open,161,,,osm,Q210466,way/107701742,2026-12-25,12.34825,51.3458
+reliant-stadium,Reliant Stadium,NRG Stadium,"Houston, TX",US,America/Chicago,30,americanFootball,nfl,Houston Texans,retractable,179,,,hand,Q1058864,,2026-12-25,-95.41083,29.68472
+reser-stadium,Reser Stadium,,"Corvallis, OR",US,America/Los_Angeles,74,americanFootball,ncaaFbs,Oregon State Beavers,open,137,,,osm,Q782386,way/41376059,2026-12-25,-123.2814,44.55953
+rheinenergiestadion,RheinEnergieStadion,Müngersdorfer Stadion,"Cologne, North Rhine-Westphalia",DE,Europe/Berlin,58,soccer,bundesliga,FC Köln,open,7,,,osm,Q151893,way/123127315,2026-12-25,6.87513,50.9335
+riazor,Riazor,,"A Coruña, Galicia",ES,Europe/Madrid,22,soccer,laLiga,Deportivo La Coruña,open,77,,,osm,Q22130,way/34237294,2026-12-25,-8.41747,43.36871
+rice-eccles-stadium,Rice–Eccles Stadium,,"Salt Lake City, UT",US,America/Denver,1311,americanFootball,ncaaFbs,Utah Utes,open,0,,,osm,Q922761,way/723550040,2026-12-25,-111.84885,40.75998
+riyadh-air-metropolitano,Riyadh Air Metropolitano,Metropolitano,Madrid,ES,Europe/Madrid,665,soccer,laLiga,Atlético Madrid,open,171,,,osm,Q1369687,way/4409945,2026-12-25,-3.59948,40.4362
+roazhon-park,Roazhon Park,,"Rennes, Brittany",FR,Europe/Paris,39,soccer,ligue1,Rennes,open,70,,,osm,Q1121760,way/25950257,2026-12-25,-1.71287,48.10748
+rogers-centre,Rogers Centre,,"Toronto, ON",CA,America/Toronto,92,baseball,mlb,Toronto Blue Jays,retractable,345,,-79.38893 43.64094,hand,Q76318,way/54223820,2026-12-25,-79.38916,43.64156
+rose-bowl,Rose Bowl,,"Pasadena, CA",US,America/Los_Angeles,272,americanFootball,ncaaFbs,UCLA Bruins,open,173,,,osm,Q582280,way/119369552,2026-12-25,-118.16763,34.16132
+ross-ade-stadium,Ross–Ade Stadium,,"West Lafayette, IN",US,America/Indiana/Indianapolis,189,americanFootball,ncaaFbs,Purdue Boilermakers,open,165,,,osm,Q3442733,way/74144840,2026-12-25,-86.91841,40.43442
+ryan-field,Ryan Field,,"Evanston, IL",US,America/Chicago,189,americanFootball,ncaaFbs,Northwestern Wildcats,open,156,,,hand,Q3453774,,2026-12-25,-87.6923,42.0654
+rynearson-stadium,Rynearson Stadium,,"Ypsilanti, MI",US,America/Detroit,224,americanFootball,ncaaFbs,Eastern Michigan Eagles,open,0,,,osm,Q14716273,way/181987556,2026-12-25,-83.64738,42.25593
+san-mames,San Mamés,,"Bilbao, Basque Country",ES,Europe/Madrid,20,soccer,laLiga,Athletic Club,open,125,,,osm,Q182864,way/650817046,2026-12-25,-2.94937,43.26417
+san-siro,San Siro,Stadio Giuseppe Meazza,"Milan, Lombardy",IT,Europe/Rome,127,soccer,serieA,AC Milan;Inter Milan,open,21,,,osm,Q133566,way/218520544,2026-12-25,9.12403,45.47808
+sanford-stadium,Sanford Stadium,,"Athens, GA",US,America/New_York,232,americanFootball,ncaaFbs,Georgia Bulldogs,open,116,,,osm,Q2221660,way/187020126,2026-12-25,-83.37336,33.9498
+santiago-bernabeu,Santiago Bernabéu,,Madrid,ES,Europe/Madrid,665,soccer,laLiga,Real Madrid,retractable,4,,,osm,Q164027,way/1446479375,2026-12-25,-3.68835,40.45306
+saputo-stadium,Saputo Stadium,,"Montréal, QC",CA,America/Toronto,216,soccer,mls,CF Montréal,open,169,,,osm,Q2093647,way/427693626,2026-12-25,-73.55266,45.56308
+sb-ballard-stadium,S.B. Ballard Stadium,,"Norfolk, VA",US,America/New_York,15,americanFootball,ncaaFbs,Old Dominion Monarchs,open,163,,,osm,Q5468640,way/48778249,2026-12-25,-76.30489,36.88891
+scheumann-stadium,Scheumann Stadium,,"Muncie, IN",US,America/Indiana/Indianapolis,292,americanFootball,ncaaFbs,Ball State Cardinals,open,0,,,osm,Q7431225,way/485108483,2026-12-25,-85.41677,40.21602
+scott-stadium,Scott Stadium,,"Charlottesville, VA",US,America/New_York,141,americanFootball,ncaaFbs,Virginia Cavaliers,open,138,,,osm,Q1133538,way/223468515,2026-12-25,-78.51371,38.0311
+scottsmiracle-gro-field,ScottsMiracle-Gro Field,Lower.com Field,"Columbus, OH",US,America/New_York,242,soccer,mls,Columbus Crew,open,172,,,osm,Q65045869,way/836864821,2026-12-25,-83.01693,39.96841
+secu-stadium,SECU Stadium,Maryland Stadium,"College Park, MD",US,America/New_York,25,americanFootball,ncaaFbs,Maryland Terrapins,open,126,,,osm,Q2929171,way/143300298,2026-12-25,-76.94725,38.99029
+selhurst-park,Selhurst Park,,"London, England",GB,Europe/London,54,soccer,premierLeague,Crystal Palace,open,142,,,osm,Q1066373,way/15111117,2026-12-25,-0.08544,51.39827
+shell-energy-stadium,Shell Energy Stadium,,"Houston, TX",US,America/Chicago,30,soccer,mls,Houston Dynamo,open,35,,,osm,Q176460,way/629536287,2026-12-25,-95.35222,29.75223
+shi-stadium,SHI Stadium,,"Piscataway, NJ",US,America/New_York,27,americanFootball,ncaaFbs,Rutgers Scarlet Knights,open,28,,,osm,Q3453599,way/1350894330,2026-12-25,-74.46529,40.51356
+signal-iduna-park,Signal Iduna Park,Westfalenstadion,"Dortmund, North Rhine-Westphalia",DE,Europe/Berlin,96,soccer,bundesliga,Borussia Dortmund,open,172,,,osm,Q150928,way/17235988,2026-12-25,7.45182,51.49261
+simmons-bank-liberty-stadium,Simmons Bank Liberty Stadium,Liberty Bowl Memorial Stadium,"Memphis, TN",US,America/Chicago,84,americanFootball,ncaaFbs,Memphis Tigers,open,144,,,osm,Q3237803,way/127419518,2026-12-25,-89.97741,35.12111
+snapdragon-stadium,Snapdragon Stadium,,"San Diego, CA",US,America/Los_Angeles,20,americanFootball;soccer,ncaaFbs;mls,San Diego State Aztecs;San Diego FC,open,6,,,osm,Q100272042,way/1351638751,2026-12-25,-117.12243,32.78419
+snp-arena,SNP Arena,,"Sinsheim, Baden-Württemberg",DE,Europe/Berlin,162,soccer,bundesliga,Hoffenheim,open,30,,,osm,Q129870,way/845769738,2026-12-25,8.88761,49.23802
+sofi-stadium,SoFi Stadium,,"Inglewood, CA",US,America/Los_Angeles,44,americanFootball,nfl,Los Angeles Chargers;Los Angeles Rams,fixed,153,,,hand,Q19520501,,2026-12-25,-118.33901,33.9534
+soldier-field,Soldier Field,,"Chicago, IL",US,America/Chicago,180,americanFootball;soccer,nfl;mls,Chicago Bears;Chicago Fire,open,176,,,osm,Q1132413,way/91535224,2026-12-25,-87.61669,41.86232
+spartan-stadium,Spartan Stadium,,"East Lansing, MI",US,America/Detroit,262,americanFootball,ncaaFbs,Michigan State Spartans,open,1,,,osm,Q2164621,way/182030221,2026-12-25,-84.48487,42.72817
+sports-illustrated-stadium,Sports Illustrated Stadium,Red Bull Arena,"Harrison, NJ",US,America/New_York,22,soccer,mls,New York Red Bulls,open,177,,,osm,Q761682,way/1350893703,2026-12-25,-74.15031,40.73687
+spotify-camp-nou,Spotify Camp Nou,Camp Nou,"Barcelona, Catalonia",ES,Europe/Madrid,47,soccer,laLiga,Barcelona,open,158,,,osm,Q159848,way/35815805,2026-12-25,2.12282,41.38089
+st-james-park,St James' Park,,"Newcastle upon Tyne, England",GB,Europe/London,54,soccer,premierLeague,Newcastle United,open,150,,,osm,Q191774,way/89176972,2026-12-25,-1.6216,54.97551
+stade-bollaert-delelis,Stade Bollaert-Delelis,,"Lens, Hauts-de-France",FR,Europe/Paris,37,soccer,ligue1,Lens,open,81,,,osm,Q854122,way/268785940,2026-12-25,2.81495,50.43288
+stade-cma-cgm-oceane,Stade CMA CGM Océane,Stade Océane,"Le Havre, Normandy",FR,Europe/Paris,5,soccer,ligue1,Le Havre,open,178,,,osm,Q219462,way/202378987,2026-12-25,0.16977,49.49878
+stade-de-la-meinau,Stade de la Meinau,,"Strasbourg, Grand Est",FR,Europe/Paris,147,soccer,ligue1,Strasbourg,open,91,,,osm,Q374883,way/186558755,2026-12-25,7.75513,48.56004
+stade-de-labbe-deschamps,Stade de l'Abbé-Deschamps,,"Auxerre, Bourgogne-Franche-Comté",FR,Europe/Paris,120,soccer,ligue1,Auxerre,open,48,,,osm,Q1347183,way/56401744,2026-12-25,3.58868,47.78675
+stade-de-laube,Stade de l'Aube,,"Troyes, Grand Est",FR,Europe/Paris,106,soccer,ligue1,Troyes,open,16,,,osm,Q2001732,way/234787537,2026-12-25,4.09852,48.30752
+stade-du-moustoir,Stade du Moustoir,,"Lorient, Brittany",FR,Europe/Paris,10,soccer,ligue1,Lorient,open,120,,,osm,Q39189,way/173786165,2026-12-25,-3.36932,47.74874
+stade-francis-le-ble,Stade Francis-Le Blé,,"Brest, Brittany",FR,Europe/Paris,49,soccer,ligue1,Brest,open,176,,,osm,Q1432517,way/60678495,2026-12-25,-4.46145,48.40288
+stade-jean-bouin,Stade Jean-Bouin,,"Paris, Île-de-France",FR,Europe/Paris,42,soccer,ligue1,Paris FC,open,97,,,osm,Q670499,way/403524547,2026-12-25,2.25293,48.8433
+stade-louis-ii,Stade Louis II,,Monaco,MC,Europe/Monaco,-9999,soccer,ligue1,Monaco,open,45,,,osm,Q318851,way/4224978,2026-12-25,7.41555,43.72759
+stade-marie-marvingt,Stade Marie-Marvingt,,"Le Mans, Pays de la Loire",FR,Europe/Paris,65,soccer,ligue1,Le Mans,open,163,,,osm,Q1862372,way/182384555,2026-12-25,0.22309,47.95916
+stade-raymond-kopa,Stade Raymond Kopa,,"Angers, Pays de la Loire",FR,Europe/Paris,42,soccer,ligue1,Angers,open,112,,,osm,Q387213,way/31053176,2026-12-25,-0.53078,47.4604
+stadio-artemio-franchi,Stadio Artemio Franchi,,"Florence, Tuscany",IT,Europe/Rome,51,soccer,serieA,Fiorentina,open,38,,,osm,Q270474,way/124109940,2026-12-25,11.28274,43.78078
+stadio-benito-stirpe,Stadio Benito Stirpe,,"Frosinone, Lazio",IT,Europe/Rome,183,soccer,serieA,Frosinone,open,38,,,osm,Q29655396,way/827871589,2026-12-25,13.32184,41.63406
+stadio-diego-armando-maradona,Stadio Diego Armando Maradona,Stadio San Paolo,"Naples, Campania",IT,Europe/Rome,14,soccer,serieA,Napoli,open,168,,,osm,Q82709,way/71450118,2026-12-25,14.19295,40.82797
+stadio-ennio-tardini,Stadio Ennio Tardini,,"Parma, Emilia-Romagna",IT,Europe/Rome,64,soccer,serieA,Parma,open,32,,,osm,Q610546,way/124245411,2026-12-25,10.33845,44.79491
+stadio-giuseppe-sinigaglia,Stadio Giuseppe Sinigaglia,,"Como, Lombardy",IT,Europe/Rome,213,soccer,serieA,Como,open,80,,,osm,Q115372,way/110018188,2026-12-25,9.07237,45.81386
+stadio-luigi-ferraris,Stadio Luigi Ferraris,,"Genoa, Liguria",IT,Europe/Rome,17,soccer,serieA,Genoa,open,141,,,osm,Q271568,way/124113467,2026-12-25,8.9525,44.4165
+stadio-olimpico,Stadio Olimpico,,"Rome, Lazio",IT,Europe/Rome,52,soccer,serieA,Lazio;Roma,open,165,,,osm,Q159884,way/667711166,2026-12-25,12.45477,41.93395
+stadio-olimpico-grande-torino,Stadio Olimpico Grande Torino,,"Turin, Piedmont",IT,Europe/Rome,245,soccer,serieA,Torino,open,179,,,osm,Q214629,way/124253933,2026-12-25,7.65002,45.04174
+stadio-pierluigi-penzo,Stadio Pierluigi Penzo,,"Venice, Veneto",IT,Europe/Rome,5,soccer,serieA,Venezia,open,172,,,osm,Q588926,way/138997432,2026-12-25,12.36399,45.42779
+stadio-renato-dallara,Stadio Renato Dall'Ara,,"Bologna, Emilia-Romagna",IT,Europe/Rome,71,soccer,serieA,Bologna,open,174,,,osm,Q757182,way/79824333,2026-12-25,11.30996,44.4923
+stadio-via-del-mare,Stadio Via del Mare,,"Lecce, Apulia",IT,Europe/Rome,53,soccer,serieA,Lecce,open,160,,,osm,Q684727,way/124114965,2026-12-25,18.20898,40.3651
+stadion-an-der-alten-forsterei,Stadion An der Alten Försterei,,Berlin,DE,Europe/Berlin,43,soccer,bundesliga,Union Berlin,open,151,,,osm,Q749172,way/54268821,2026-12-25,13.56814,52.45738
+stadium-de-toulouse,Stadium de Toulouse,,"Toulouse, Occitania",FR,Europe/Paris,150,soccer,ligue1,Toulouse,open,112,,,osm,Q738044,way/127530698,2026-12-25,1.43406,43.58328
+stadium-of-light,Stadium of Light,,"Sunderland, England",GB,Europe/London,36,soccer,premierLeague,Sunderland,open,152,,,osm,Q31969,way/34334251,2026-12-25,-1.38818,54.91444
+stamford-bridge,Stamford Bridge,,"London, England",GB,Europe/London,25,soccer,premierLeague,Chelsea,open,144,,,osm,Q171458,way/306370311,2026-12-25,-0.19096,51.48173
+stanford-stadium,Stanford Stadium,,"Stanford, CA",US,America/Los_Angeles,10,americanFootball,ncaaFbs,Stanford Cardinal,open,138,,,osm,Q692470,way/175928719,2026-12-25,-122.1611,37.43451
+state-farm-stadium,State Farm Stadium,,"Glendale, AZ",US,America/Phoenix,347,americanFootball,nfl,Arizona Cardinals,retractable,148,,,osm,Q756433,way/130353352,2026-12-25,-112.26251,33.52772
+subaru-park,Subaru Park,,"Chester, PA",US,America/New_York,1,soccer,mls,Philadelphia Union,open,171,,,osm,Q1637843,way/182552791,2026-12-25,-75.37848,39.83281
+sun-bowl-stadium,Sun Bowl Stadium,,"El Paso, TX",US,America/Denver,1194,americanFootball,ncaaFbs,UTEP Miners,open,164,,,osm,Q3503735,way/248915069,2026-12-25,-106.50796,31.77333
+sutter-health-park,Sutter Health Park,,"West Sacramento, CA",US,America/Los_Angeles,14,baseball,mlb,Athletics,open,46,,-121.5143 38.58003,osm,Q3418115,way/32605513,2026-12-25,-121.51354,38.58062
+t-mobile-park,T-Mobile Park,,"Seattle, WA",US,America/Los_Angeles,56,baseball,mlb,Seattle Mariners,retractable,49,,-122.33302 47.59103,hand,Q1193117,relation/5729177,2026-12-25,-122.33231,47.59145
+target-field,Target Field,,"Minneapolis, MN",US,America/Chicago,262,baseball,mlb,Minnesota Twins,open,88,,-93.27841 44.9817,osm,Q1156635,relation/2197871,2026-12-25,-93.27753,44.98172
+tdecu-stadium,TDECU Stadium,,"Houston, TX",US,America/Chicago,30,americanFootball,ncaaFbs,Houston Cougars,open,109,,,osm,Q14711138,way/1350963741,2026-12-25,-95.34918,29.722
+tiger-stadium,Tiger Stadium,,"Baton Rouge, LA",US,America/Chicago,20,americanFootball,ncaaFbs,LSU Tigers,open,157,,,osm,Q1594708,way/119361456,2026-12-25,-91.1838,30.41203
+tottenham-hotspur-stadium,Tottenham Hotspur Stadium,,"London, England",GB,Europe/London,15,soccer,premierLeague,Tottenham Hotspur,open,176,,,osm,Q55074091,way/636941979,2026-12-25,-0.06623,51.60421
+toyota-stadium,Toyota Stadium,,"Frisco, TX",US,America/Chicago,216,soccer,mls,FC Dallas,open,174,,,osm,Q1140457,way/623570023,2026-12-25,-96.83517,33.15433
+tql-stadium,TQL Stadium,,"Cincinnati, OH",US,America/New_York,267,soccer,mls,FC Cincinnati,open,169,,,osm,Q54465634,way/782006754,2026-12-25,-84.52229,39.11105
+tropicana-field,Tropicana Field,,"St. Petersburg, FL",US,America/New_York,16,baseball,mlb,Tampa Bay Rays,fixed,359,,-82.65312 27.76772,hand,Q1810119,relation/19808122,2026-12-25,-82.65313,27.76828
+truist-park,Truist Park,,"Atlanta, GA",US,America/New_York,326,baseball,mlb,Atlanta Braves,open,145,,-84.46807 33.89117,hand,Q17003430,way/559996049,2026-12-25,-84.46761,33.89062
+u-power-stadium,U-Power Stadium,Stadio Brianteo,"Monza, Lombardy",IT,Europe/Rome,171,soccer,serieA,Monza,open,7,,,osm,Q1851616,way/836766299,2026-12-25,9.30811,45.58306
+ub-stadium,UB Stadium,,"Amherst, NY",US,America/New_York,182,americanFootball,ncaaFbs,Buffalo Bulls,open,0,,,osm,Q7894992,way/640138893,2026-12-25,-78.77752,42.99916
+ufcu-stadium,UFCU Stadium,Bobcat Stadium,"San Marcos, TX",US,America/Chicago,194,americanFootball,ncaaFbs,Texas State Bobcats,open,171,,,osm,Q14710340,way/610747956,2026-12-25,-97.92553,29.89103
+unipol-domus,Unipol Domus,,"Cagliari, Sardinia",IT,Europe/Rome,41,soccer,serieA,Cagliari,open,173,,,osm,Q30880646,way/522940395,2026-12-25,9.13739,39.19966
+university-stadium,University Stadium,,"Albuquerque, NM",US,America/Denver,1513,americanFootball,ncaaFbs,New Mexico Lobos,open,0,,,osm,Q936242,way/191004354,2026-12-25,-106.6283,35.06699
+ursapharm-arena-an-der-kaiserlinde,Ursapharm-Arena an der Kaiserlinde,Waldstadion an der Kaiserlinde,"Spiesen-Elversberg, Saarland",DE,Europe/Berlin,353,soccer,bundesliga,Elversberg,open,131,,,osm,Q474858,way/31339206,2026-12-25,7.12171,49.31881
+us-bank-stadium,U.S. Bank Stadium,,"Minneapolis, MN",US,America/Chicago,262,americanFootball,nfl,Minnesota Vikings,fixed,131,,,hand,Q7929512,,2026-12-25,-93.25806,44.97389
+valley-childrens-stadium,Valley Children's Stadium,Bulldog Stadium,"Fresno, CA",US,America/Los_Angeles,99,americanFootball,ncaaFbs,Fresno State Bulldogs,open,0,,,osm,Q583581,way/187080903,2026-12-25,-119.75807,36.81441
+vaught-hemingway-stadium,Vaught–Hemingway Stadium,,"Oxford, MS",US,America/Chicago,155,americanFootball,ncaaFbs,Ole Miss Rebels,open,33,,,osm,Q3555083,way/242316643,2026-12-25,-89.5342,34.36199
+veltins-arena,Veltins-Arena,Arena AufSchalke,"Gelsenkirchen, North Rhine-Westphalia",DE,Europe/Berlin,48,soccer,bundesliga,Schalke 04,retractable,42,,,osm,Q150961,way/331441037,2026-12-25,7.06758,51.5546
+veterans-memorial-stadium,Veterans Memorial Stadium,,"Troy, AL",US,America/Chicago,169,americanFootball,ncaaFbs,Troy Trojans,open,179,,,osm,Q7923659,way/194186576,2026-12-25,-85.95184,31.79955
+villa-park,Villa Park,,"Birmingham, England",GB,Europe/London,149,soccer,premierLeague,Aston Villa,open,145,,,osm,Q175339,way/124420181,2026-12-25,-1.88486,52.50913
+vitality-stadium,Vitality Stadium,Dean Court,"Bournemouth, England",GB,Europe/London,19,soccer,premierLeague,Bournemouth,open,142,,,osm,Q619094,way/632607160,2026-12-25,-1.83829,50.73521
+volksparkstadion,Volksparkstadion,,Hamburg,DE,Europe/Berlin,9,soccer,bundesliga,Hamburger SV,open,8,,,osm,Q150933,way/123124326,2026-12-25,9.89863,53.58715
+waldo-stadium,Waldo Stadium,,"Kalamazoo, MI",US,America/Detroit,242,americanFootball,ncaaFbs,Western Michigan Broncos,open,47,,,osm,Q7961584,way/113757506,2026-12-25,-85.6011,42.28574
+wallace-wade-stadium,Wallace Wade Stadium,,"Durham, NC",US,America/New_York,121,americanFootball,ncaaFbs,Duke Blue Devils,open,167,,,osm,Q3565475,way/133334235,2026-12-25,-78.94172,35.99539
+war-memorial-stadium,War Memorial Stadium,,"Laramie, WY",US,America/Denver,2190,americanFootball,ncaaFbs,Wyoming Cowboys,open,5,,,osm,Q3566222,way/130530282,2026-12-25,-105.56827,41.31172
+warren-mcguirk-alumni-stadium,Warren McGuirk Alumni Stadium,,"Amherst, MA",US,America/New_York,79,americanFootball,ncaaFbs,UMass Minutemen,open,4,,,osm,Q6588293,way/182055817,2026-12-25,-72.53602,42.3773
+weserstadion,Weserstadion,,Bremen,DE,Europe/Berlin,17,soccer,bundesliga,Werder Bremen,open,107,,,osm,Q154475,way/56014971,2026-12-25,8.83767,53.06643
+williams-brice-stadium,Williams-Brice Stadium,,"Columbia, SC",US,America/New_York,97,americanFootball,ncaaFbs,South Carolina Gamecocks,open,150,,,osm,Q940522,way/187031723,2026-12-25,-81.01918,33.97309
+williams-stadium,Williams Stadium,,"Lynchburg, VA",US,America/New_York,225,americanFootball,ncaaFbs,Liberty Flames,open,174,,,osm,Q8021099,way/527975098,2026-12-25,-79.17502,37.35444
+wrigley-field,Wrigley Field,,"Chicago, IL",US,America/Chicago,180,baseball,mlb,Chicago Cubs,open,37,,-87.65592 41.94779,hand,Q1052807,relation/2083717,2026-12-25,-87.65536,41.94835
+wwk-arena,WWK Arena,,"Augsburg, Bavaria",DE,Europe/Berlin,489,soccer,bundesliga,Augsburg,open,178,,,osm,Q167418,way/181899832,2026-12-25,10.88595,48.32311
+yager-stadium,Yager Stadium,,"Oxford, OH",US,America/New_York,280,americanFootball,ncaaFbs,Miami RedHawks,open,166,,,osm,Q8046702,way/83700956,2026-12-25,-84.73292,39.51952
+yankee-stadium,Yankee Stadium,,"The Bronx, NY",US,America/New_York,19,baseball;soccer,mlb;mls,New York Yankees;New York City FC,open,75,baseball:75;soccer:31,-73.92708 40.82947,hand,Q753529,way/182916837,2026-12-25,-73.92627,40.82963
+yulman-stadium,Yulman Stadium,,"New Orleans, LA",US,America/Chicago,18,americanFootball,ncaaFbs,Tulane Green Wave,open,31,,,osm,Q8060993,relation/4577033,2026-12-25,-90.11669,29.94462
